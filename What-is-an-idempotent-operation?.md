@@ -1,6 +1,6 @@
 English Meaning: denoting an element of a set which is unchanged in value when multiplied or otherwise operated on by itself.
 
-**Note: **
+### Note:
 
 idempotent methods, they are HTTP methods which can be called multiple times and they will produce the same result. They are considered the safe option to update a resource on the Server.
 
