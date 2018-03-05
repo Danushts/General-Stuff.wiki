@@ -1,8 +1,8 @@
-**Syntax : **
+**Syntax:**
 
 curl -i "https://api.github.com/repos/<repo-owner>/<repo-name>/issues" -u "<user-name>"
 
-Example : 
+**Example:** 
 
 curl -i "https://api.github.com/repos/Danushts/General-Stuff/issues" -u "danushts"
 
